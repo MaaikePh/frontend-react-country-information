@@ -30,7 +30,7 @@ function App() {
         <>
             <img className='world-map' src={bannerImage} alt='World Map'/>
             <div className='show-button'>
-                {countries.length === 0 ? <button type='button' onClick={fetchCountries}>Klik hier</button> :
+                {countries.length === 0 ? <button type='button' onClick={fetchCountries}>Voor alle landen klik hier</button> :
                     <h1>World Regions</h1>}
             </div>
             <ul className='country-list'>
